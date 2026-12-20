@@ -19,7 +19,7 @@ Uses the same Windows mechanism as **Settings → System → Sound → Volume mi
 
 ## Download
 
-Grab the latest Windows build from **[Releases](https://github.com/vincentperezzz/Audsplit/releases)**.
+Grab the latest Windows build from **[Releases](https://github.com/vnzbuilds/Audsplit/releases)**.
 
 Unzip → run `AUDSPLIT.exe` → flyout opens; thereafter left-click the tray icon.
 
